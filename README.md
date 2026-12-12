@@ -8,10 +8,12 @@ ITU AUV Team main software stack
 | main ci      | [![Build Status](https://github.com/itu-auv/auv-software/actions/workflows/main_ci.yml/badge.svg)](https://github.com/itu-auv/auv-software/actions/workflows/main_ci.yml/badge.svg)                             |
 | scheduled ci | [![Build Status](https://github.com/itu-auv/auv-software/actions/workflows/build_and_push_scheduled.yml/badge.svg)](https://github.com/itu-auv/auv-software/actions/workflows/build_and_push_scheduled.yml/badge.svg) |
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ROBOTICS%20%26%20AUTONOMOUS-0891B2?style=for-the-badge" alt="Robotics & Autonomous Systems" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
